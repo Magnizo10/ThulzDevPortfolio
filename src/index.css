@@ -1,0 +1,90 @@
+:root {
+  --bg: #0f0718;
+  --surface: rgba(68, 46, 96, 0.54);
+  --card-soft: rgba(86, 59, 120, 0.46);
+  --card-strong: rgba(104, 73, 145, 0.56);
+  --pill-bg: rgba(255, 255, 255, 0.14);
+  --text: #e4d8f5;
+  --heading-color: #fff4ff;
+  --accent: #ff68c4;
+  --accent-strong: #7f5cff;
+  --border: rgba(255, 244, 255, 0.2);
+  --border-strong: rgba(255, 244, 255, 0.34);
+  --shadow: 0 28px 80px rgba(5, 0, 16, 0.45);
+  --sans: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --heading: Georgia, 'Times New Roman', serif;
+
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background:
+    radial-gradient(circle at center, rgba(255, 255, 255, 0.05), transparent 38%),
+    radial-gradient(circle at top left, rgba(255, 104, 196, 0.22), transparent 25%),
+    radial-gradient(circle at top right, rgba(127, 92, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #12071b 0%, #1a0c2b 48%, #12061f 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-family: var(--heading);
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  max-width: 12ch;
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 0.85rem;
+}
+
+p {
+  margin: 0;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 85%);
+  pointer-events: none;
+}
